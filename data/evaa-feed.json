@@ -10762,5 +10762,29 @@
     "evaa": 2189.13842001,
     "usd": 5742,
     "tags": []
+  },
+  {
+    "key": "0x2f2ac266c6abad0a3350d899f82f126b1e2ddfa029e93aeb0a1ce2ba6cfee507:251",
+    "type": "transfer",
+    "chain": "bsc",
+    "time": "2026-11-29T01:07:26.000Z",
+    "hash": "0x2f2ac266c6abad0a3350d899f82f126b1e2ddfa029e93aeb0a1ce2ba6cfee507",
+    "from": "0x0389540b4a8f51cbe54fbadcfd9c08828d55bf4d",
+    "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "evaa": 5336.94408618,
+    "usd": 13219,
+    "tags": []
+  },
+  {
+    "key": "0x063545bb15a8c1fe3921343d5084c270fd12f883d0d0b9aab3501f404e2d1e57:28",
+    "type": "transfer",
+    "chain": "bsc",
+    "time": "2026-11-29T01:14:18.000Z",
+    "hash": "0x063545bb15a8c1fe3921343d5084c270fd12f883d0d0b9aab3501f404e2d1e57",
+    "from": "0x6d64b6eb4a282743fdcea9d0de7cc2fa4c6ca790",
+    "to": "0xb300000b72deaeb607a12d5f54773d1c19c7028d",
+    "evaa": 3136.3425210045175,
+    "usd": 7768,
+    "tags": []
   }
 ]
