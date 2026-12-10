@@ -1,53 +1,5 @@
 [
   {
-    "key": "0x4dac27ce20353b7db231c2564d8313b533545240dde31edfb12dd9b560f64a50:swap",
-    "type": "swap",
-    "chain": "bsc",
-    "time": "2026-11-27T13:19:59Z",
-    "hash": "0x4dac27ce20353b7db231c2564d8313b533545240dde31edfb12dd9b560f64a50",
-    "wallet": "0x12224026409bb9857f8d40a4f87165a4db06e280",
-    "side": "buy",
-    "evaa": 2975.37879005137,
-    "usd": 5617,
-    "tags": []
-  },
-  {
-    "key": "0x70c0fb71c0412b28a04ce03c6023344635cf18020ac3fcae94a4f0f836668ab6:88",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-27T21:10:47.000Z",
-    "hash": "0x70c0fb71c0412b28a04ce03c6023344635cf18020ac3fcae94a4f0f836668ab6",
-    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-    "to": "0x83a09c91ac597f4c85bf99f06dadf59005a250f3",
-    "evaa": 85207.003,
-    "usd": 114122,
-    "tags": []
-  },
-  {
-    "key": "0x005cbe349c81dd0d14ec189768e395dd5883c650f4564a64ffa4326ea0c5656b:97",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-27T21:12:20.000Z",
-    "hash": "0x005cbe349c81dd0d14ec189768e395dd5883c650f4564a64ffa4326ea0c5656b",
-    "from": "0x83a09c91ac597f4c85bf99f06dadf59005a250f3",
-    "to": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-    "evaa": 85207.003,
-    "usd": 114122,
-    "tags": []
-  },
-  {
-    "key": "0xff9e0814e5d7ded4158078434f60ac374ec148fe25798ca19369a3ff8dc7d1b6:198",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-28T03:07:12.000Z",
-    "hash": "0xff9e0814e5d7ded4158078434f60ac374ec148fe25798ca19369a3ff8dc7d1b6",
-    "from": "0x035ae7d933dcbfe617ffba194a88af0c2867b90c",
-    "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-    "evaa": 19695.5872689,
-    "usd": 28534,
-    "tags": []
-  },
-  {
     "key": "0xcfbc48fe1404700926a27a1707a28476ee56bff06a5c9a2787b16abbfc4b02d7:0",
     "type": "transfer",
     "chain": "bsc",
@@ -11997,6 +11949,54 @@
     "to": "0x4a7a526b278aef9a7db86f90f4de3fb19dd16c43",
     "evaa": 19803.5,
     "usd": 8302,
+    "tags": []
+  },
+  {
+    "key": "0x4a4c3e803ca0fe637f402f4bd58454ee38e12455a7889f95c86847aea1a14878:swap",
+    "type": "swap",
+    "chain": "bsc",
+    "time": "2026-12-10T14:32:08Z",
+    "hash": "0x4a4c3e803ca0fe637f402f4bd58454ee38e12455a7889f95c86847aea1a14878",
+    "wallet": "0xd49d4865a1833bd716ac41875df4ecc154a346f4",
+    "side": "buy",
+    "evaa": 13002.8255559192,
+    "usd": 6245,
+    "tags": []
+  },
+  {
+    "key": "0xd4e69dc13b4e7f9851b388ce926f073c250794a7226770ca96eeb87d47ee33b5:swap",
+    "type": "swap",
+    "chain": "bsc",
+    "time": "2026-12-10T14:51:13Z",
+    "hash": "0xd4e69dc13b4e7f9851b388ce926f073c250794a7226770ca96eeb87d47ee33b5",
+    "wallet": "0xd16a58fbe9b142e098c44a5e7b90ecbd76d58ee0",
+    "side": "sell",
+    "evaa": 9779.37842245517,
+    "usd": 5096,
+    "tags": []
+  },
+  {
+    "key": "0x561e3271598957b0d3751202db473c7bde8787ecd5d084708fe84310c5afaab2:swap",
+    "type": "swap",
+    "chain": "bsc",
+    "time": "2026-12-10T14:51:13Z",
+    "hash": "0x561e3271598957b0d3751202db473c7bde8787ecd5d084708fe84310c5afaab2",
+    "wallet": "0x3ea027748b631f4f919b7fa2b34bad9ff4b29263",
+    "side": "buy",
+    "evaa": 12388.8719349249,
+    "usd": 6377,
+    "tags": []
+  },
+  {
+    "key": "0xdf86acdf80e55b1ccd501fc5f24703d125d9475b7e206b2fa3e94bdee7c3c6ca:113",
+    "type": "transfer",
+    "chain": "bsc",
+    "time": "2026-12-10T20:07:37.000Z",
+    "hash": "0xdf86acdf80e55b1ccd501fc5f24703d125d9475b7e206b2fa3e94bdee7c3c6ca",
+    "from": "0x0389540b4a8f51cbe54fbadcfd9c08828d55bf4d",
+    "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "evaa": 22419.41774153,
+    "usd": 9758,
     "tags": []
   }
 ]
