@@ -1,53 +1,5 @@
 [
   {
-    "key": "0x316f9c4c5201a35c8976826a65e712537eb62beb22488b05fd1cbefd4939095f:44",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-30T03:16:04.000Z",
-    "hash": "0x316f9c4c5201a35c8976826a65e712537eb62beb22488b05fd1cbefd4939095f",
-    "from": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
-    "to": "0x6122b79e379e10d41627abdcadd8e08834134620",
-    "evaa": 479.93,
-    "usd": 5395,
-    "tags": []
-  },
-  {
-    "key": "0x3a9e85b4cdeb2ca0b1aeff5e12ddfee32d5dd6ef72466d8493bef1a6375ce82a:290",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-30T03:17:33.000Z",
-    "hash": "0x3a9e85b4cdeb2ca0b1aeff5e12ddfee32d5dd6ef72466d8493bef1a6375ce82a",
-    "from": "0x8bddffdc05a32bda7c2d0f9cad4fed61e2d5c4de",
-    "to": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
-    "evaa": 3999.9984000000004,
-    "usd": 44968,
-    "tags": []
-  },
-  {
-    "key": "0x48833dcd789f1fffaf3c108b85b40dc78c09d5affd0829a618278814887846dd:170",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-30T03:18:04.000Z",
-    "hash": "0x48833dcd789f1fffaf3c108b85b40dc78c09d5affd0829a618278814887846dd",
-    "from": "0x6122b79e379e10d41627abdcadd8e08834134620",
-    "to": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
-    "evaa": 479.93,
-    "usd": 5395,
-    "tags": []
-  },
-  {
-    "key": "0x237c55c91ae029355d7db756cd0244e782a95962f9a3535ff4df4366764b41c7:13",
-    "type": "transfer",
-    "chain": "bsc",
-    "time": "2026-11-30T03:19:08.000Z",
-    "hash": "0x237c55c91ae029355d7db756cd0244e782a95962f9a3535ff4df4366764b41c7",
-    "from": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-    "to": "0x6aba0315493b7e6989041c91181337b662fb1b90",
-    "evaa": 922.1686939900001,
-    "usd": 10367,
-    "tags": []
-  },
-  {
     "key": "0x237c55c91ae029355d7db756cd0244e782a95962f9a3535ff4df4366764b41c7:16",
     "type": "transfer",
     "chain": "bsc",
@@ -11997,6 +11949,54 @@
     "to": "0x3e62e6b1d3f22408f24f052b5451cdaee061badc",
     "evaa": 12462.9019427819,
     "usd": 6416,
+    "tags": []
+  },
+  {
+    "key": "0xcd81c3265e689b4f6737b39f986350b36ce538a9d858e280a737fc515126b820:swap",
+    "type": "swap",
+    "chain": "bsc",
+    "time": "2026-12-20T01:08:24Z",
+    "hash": "0xcd81c3265e689b4f6737b39f986350b36ce538a9d858e280a737fc515126b820",
+    "wallet": "0x7d02d77006894b5e0ef6e59881097594d2e50c4c",
+    "side": "buy",
+    "evaa": 13585.9411909558,
+    "usd": 6519,
+    "tags": []
+  },
+  {
+    "key": "0x57cee778f3039cb1fcedfbe028557ca2761c14179094641a421ce25b7c992270:swap",
+    "type": "swap",
+    "chain": "bsc",
+    "time": "2026-12-20T01:08:24Z",
+    "hash": "0x57cee778f3039cb1fcedfbe028557ca2761c14179094641a421ce25b7c992270",
+    "wallet": "0x43379d9216bc2aa21b623248339e24a5249e8caa",
+    "side": "sell",
+    "evaa": 13580.7114694665,
+    "usd": 6213,
+    "tags": []
+  },
+  {
+    "key": "0xfda22a86bdfa2f1f7cc0cd172c8ea9ef5c73d16eb3fbbcff5781afa16308e096:952",
+    "type": "transfer",
+    "chain": "bsc",
+    "time": "2026-12-20T01:23:32.000Z",
+    "hash": "0xfda22a86bdfa2f1f7cc0cd172c8ea9ef5c73d16eb3fbbcff5781afa16308e096",
+    "from": "0x4fe0165a52432d831b7104bce62c2c55cfb9758f",
+    "to": "0x8ee58b5abc28b9cd6948b87782d305735978ddb0",
+    "evaa": 10000,
+    "usd": 5045,
+    "tags": []
+  },
+  {
+    "key": "0xb984ae578d151e577e6a241d68e7357b93d15f3eb3d1d0b11d8653472ba005c5:353",
+    "type": "transfer",
+    "chain": "bsc",
+    "time": "2026-12-20T02:06:41.000Z",
+    "hash": "0xb984ae578d151e577e6a241d68e7357b93d15f3eb3d1d0b11d8653472ba005c5",
+    "from": "0x8ee58b5abc28b9cd6948b87782d305735978ddb0",
+    "to": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "evaa": 10000,
+    "usd": 5045,
     "tags": []
   }
 ]
