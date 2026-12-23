@@ -1,16 +1,16 @@
 {
- "time": "2026-12-23T02:57:48.195Z",
+ "time": "2026-12-23T09:33:45.091Z",
  "errors": [],
- "price": 0.456812329589192,
+ "price": 0.446746556628385,
  "scan": {
-  "from": 140939714,
-  "done": 140948714,
-  "latest": 140948714,
-  "calls": 3,
+  "from": 140992491,
+  "done": 141001491,
+  "latest": 141001491,
+  "calls": 2,
   "error": null
  },
  "added": 0,
  "total": 1000,
- "lastBlock": 140948714,
+ "lastBlock": 141001491,
  "rpc": "https://bsc-rpc.publicnode.com"
 }
